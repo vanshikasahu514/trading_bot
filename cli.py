@@ -1,0 +1,1 @@
+python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
